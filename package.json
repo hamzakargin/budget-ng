@@ -1,0 +1,49 @@
+{
+  "name": "budget-ng",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build"
+  },
+  "dependencies": {
+    "@angular/common": "17.3.12",
+    "@angular/compiler": "17.3.12",
+    "@angular/core": "17.3.12",
+    "@angular/forms": "17.3.12",
+    "@angular/platform-browser": "17.3.12",
+    "rxjs": "7.8.1",
+    "tslib": "2.6.2",
+    "zone.js": "0.14.2"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "17.3.17",
+    "@angular/cli": "17.3.17",
+    "@angular/compiler-cli": "17.3.12",
+    "typescript": "5.2.2"
+  },
+  "overrides": {
+    "@babel/core": "7.29.21",
+    "ajv@8": "8.20.0",
+    "esbuild": "0.25.12",
+    "glob": "14.0.9",
+    "http-proxy-middleware": "2.0.12",
+    "minimatch": "11.0.20",
+    "picomatch@4": "4.0.7",
+    "piscina": "4.9.4",
+    "postcss": "8.5.35",
+    "rollup": "4.71.1",
+    "semver@7": "7.8.6",
+    "serialize-javascript": "7.1.5",
+    "tar": "7.5.24",
+    "terser": "5.51.4",
+    "tmp": "0.2.7",
+    "uuid": "11.1.1",
+    "vite": "6.4.6",
+    "webpack": "5.111.1",
+    "webpack-dev-middleware": "7.4.6",
+    "webpack-dev-server": "5.2.7",
+    "websocket-driver": "0.8.3"
+  }
+}
